@@ -1,0 +1,159 @@
+# Production Configuration for DeepSHM System
+# Airbus Industrial Deployment
+
+system:
+  name: "DeepSHM-Production"
+  version: "1.0.0"
+  environment: "production"
+  deployment_region: "eu-west-1"
+
+# Database Configuration
+database:
+  primary:
+    host: "${DB_HOST}"
+    port: 5432
+    database: "deepshm_prod"
+    username: "${DB_USER}"
+    password: "${DB_PASSWORD}"
+    ssl_mode: "require"
+    connection_pool_size: 20
+    max_overflow: 30
+    
+  timeseries:
+    host: "${INFLUX_HOST}"
+    port: 8086
+    database: "sensor_data"
+    username: "${INFLUX_USER}"
+    password: "${INFLUX_PASSWORD}"
+    retention_policy: "30d"
+    
+  cache:
+    host: "${REDIS_HOST}"
+    port: 6379
+    password: "${REDIS_PASSWORD}"
+    db: 0
+    max_connections: 50
+
+# Message Queue Configuration
+message_queue:
+  broker_url: "${RABBITMQ_URL}"
+  result_backend: "${REDIS_URL}"
+  task_serializer: "json"
+  result_serializer: "json"
+  timezone: "UTC"
+  
+# Data Streaming
+streaming:
+  kafka:
+    bootstrap_servers: "${KAFKA_BROKERS}"
+    security_protocol: "SASL_SSL"
+    sasl_mechanism: "PLAIN"
+    sasl_username: "${KAFKA_USER}"
+    sasl_password: "${KAFKA_PASSWORD}"
+    
+  topics:
+    sensor_data: "aircraft.sensors.raw"
+    anomalies: "aircraft.anomalies.detected"
+    maintenance: "aircraft.maintenance.alerts"
+    
+# Model Configuration
+models:
+  anomaly_detection:
+    model_path: "/models/anomaly_cnn_v2.1.pth"
+    threshold: 0.75
+    batch_size: 64
+    inference_timeout: 5.0
+    
+  damage_localization:
+    model_path: "/models/damage_unet_v1.3.pth"
+    confidence_threshold: 0.8
+    min_damage_size: 2.0  # mm
+    
+  prognostics:
+    model_path: "/models/rul_lstm_v1.1.pth"
+    prediction_horizon: 500  # cycles
+    uncertainty_quantiles: [0.05, 0.95]
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  timeout: 30
+  max_request_size: 100MB
+  rate_limiting:
+    requests_per_minute: 1000
+    burst_size: 100
+    
+# Security
+security:
+  jwt_secret: "${JWT_SECRET}"
+  jwt_expiry: 3600  # seconds
+  encryption_key: "${ENCRYPTION_KEY}"
+  allowed_origins:
+    - "https://maintenance.airbus.com"
+    - "https://ops.airbus.com"
+    
+# Monitoring & Logging
+monitoring:
+  prometheus:
+    enabled: true
+    port: 9090
+    metrics_path: "/metrics"
+    
+  logging:
+    level: "INFO"
+    format: "json"
+    file: "/var/log/deepshm/app.log"
+    max_size: "100MB"
+    backup_count: 10
+    
+  alerts:
+    email_smtp: "${SMTP_SERVER}"
+    email_port: 587
+    email_user: "${SMTP_USER}"
+    email_password: "${SMTP_PASSWORD}"
+    
+# Aircraft Configuration
+aircraft:
+  supported_types:
+    - "A350-900"
+    - "A350-1000"
+    - "A320neo"
+    - "A380-800"
+    
+  sensor_mapping:
+    fbg_sensors: 16
+    acoustic_sensors: 8
+    strain_gauges: 12
+    temperature_sensors: 4
+    
+# Maintenance Integration
+maintenance:
+  sap_integration:
+    enabled: true
+    endpoint: "${SAP_ENDPOINT}"
+    username: "${SAP_USER}"
+    password: "${SAP_PASSWORD}"
+    
+  work_order_creation:
+    auto_create: true
+    priority_mapping:
+      critical: "1"
+      high: "2"
+      medium: "3"
+      low: "4"
+
+# Compliance & Certification
+compliance:
+  do178c_level: "C"
+  easa_certification: true
+  data_retention_years: 7
+  audit_logging: true
+  
+# Performance Thresholds
+performance:
+  max_inference_latency_ms: 100
+  max_data_processing_delay_s: 5
+  min_model_accuracy: 0.95
+  max_false_positive_rate: 0.02
