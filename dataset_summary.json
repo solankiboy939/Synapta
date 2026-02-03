@@ -1,0 +1,62 @@
+{
+  "acquisition_date": "2026-02-04T00:33:03.727870",
+  "datasets": {
+    "nasa_turbofan": {
+      "description": "Turbofan engine degradation simulation",
+      "samples": "~30,000 time series",
+      "use_case": "Prognostics and RUL prediction",
+      "format": "CSV"
+    },
+    "nasa_bearing": {
+      "description": "Bearing vibration run-to-failure",
+      "samples": "~500 vibration files",
+      "use_case": "Anomaly detection",
+      "format": "CSV"
+    },
+    "nasa_battery": {
+      "description": "Battery aging and capacity degradation",
+      "samples": "4 batteries, ~800 cycles",
+      "use_case": "Prognostics",
+      "format": "HDF5"
+    },
+    "composite_ultrasonic": {
+      "description": "Ultrasonic C-scan damage detection",
+      "samples": "500 inspection images",
+      "use_case": "Damage localization",
+      "format": "NumPy arrays"
+    },
+    "composite_thermographic": {
+      "description": "Thermographic damage inspection",
+      "samples": "300 thermal images",
+      "use_case": "Damage detection",
+      "format": "NumPy arrays"
+    },
+    "impact_damage": {
+      "description": "Composite impact damage test results",
+      "samples": "90 impact tests",
+      "use_case": "Damage assessment",
+      "format": "CSV"
+    },
+    "sensor_timeseries": {
+      "description": "Multi-sensor flight data",
+      "samples": "100 flights, ~2M data points",
+      "use_case": "Real-time monitoring",
+      "format": "CSV"
+    }
+  },
+  "total_size_gb": 2.5,
+  "recommended_usage": {
+    "training": [
+      "nasa_turbofan",
+      "nasa_bearing",
+      "composite_ultrasonic"
+    ],
+    "validation": [
+      "composite_thermographic",
+      "impact_damage"
+    ],
+    "testing": [
+      "sensor_timeseries"
+    ]
+  }
+}
