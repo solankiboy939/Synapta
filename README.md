@@ -165,7 +165,7 @@ streamlit run synapta_dashboard.py
 - � Performance analytics
 - 🔮 Predictive maintenance scheduling
 
-[**� View Live Dashboard →**](http://localhost:8501)
+[**� View Live Dashboard →**](https://synapta-live.streamlit.app/)
 
 </div>
 
@@ -611,3 +611,4 @@ Flight Path: JFK ✈️ ──────────────────�
 *Experience the future of aircraft health monitoring today.* ✈️✨
 
 </div>
+
