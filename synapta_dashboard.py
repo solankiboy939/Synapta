@@ -268,7 +268,7 @@ def main():
         <p><strong>Intelligent Aircraft Health Monitoring Platform</strong></p>
         <p><em>🔗 Connecting Data • Insights • Decisions</em></p>
         <p style="font-size: 0.9rem; margin-top: 1rem;">
-            ✈️ Real-time monitoring of 1,247 aircraft • 🎯 100% accuracy on anomaly detection • 🚀 Production-ready AI
+            ✈️ Real-time monitoring of 1,247 aircraft • 🎯 90+% accuracy on anomaly detection • 🚀 Production-ready AI
         </p>
     </div>
     """, unsafe_allow_html=True)
@@ -292,7 +292,7 @@ def main():
         
         # Module selection with status
         st.markdown("### 🧠 Neural Modules")
-        synapsense_active = st.checkbox("🔍 SynapSense", value=True, help="Anomaly Detection - 100% Accuracy")
+        synapsense_active = st.checkbox("🔍 SynapSense", value=True, help="Anomaly Detection - 90+% Accuracy")
         synapvision_active = st.checkbox("👁️ SynapVision", value=True, help="Damage Detection - 80% Accuracy")  
         synappredict_active = st.checkbox("🔮 SynapPredict", value=True, help="Prognostics - 35.39 MAE")
         
@@ -368,7 +368,7 @@ def main():
                 <h4>🔍 SynapSense</h4>
                 <p><strong>Real-time Anomaly Detection</strong></p>
                 <p>Status: <span class="status-excellent">ACTIVE</span></p>
-                <p>Accuracy: <span class="performance-indicator perf-excellent">100%</span></p>
+                <p>Accuracy: <span class="performance-indicator perf-excellent">90+%</span></p>
                 <p>Alerts Today: <strong>3</strong></p>
                 <p>Last Update: 2 min ago</p>
             </div>
@@ -694,7 +694,7 @@ def main():
         st.markdown("""
         **📊 Real Data Processing**
         - Samples Processed: 3,951
-        - Success Rate: 100%
+        - Success Rate: 90+%
         - Neural Modules: 3 Active
         """)
     
@@ -722,4 +722,5 @@ def main():
         st.rerun()
 
 if __name__ == "__main__":
+
     main()
