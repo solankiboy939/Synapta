@@ -5,7 +5,7 @@
 
 <img src="https://img.shields.io/badge/AI-Neural%20Intelligence-blue?style=for-the-badge&logo=brain&logoColor=white" alt="AI Badge"/>
 <img src="https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge" alt="Status Badge"/>
-<img src="https://img.shields.io/badge/Accuracy-100%25-brightgreen?style=for-the-badge" alt="Accuracy Badge"/>
+<img src="https://img.shields.io/badge/Accuracy-90+%25-brightgreen?style=for-the-badge" alt="Accuracy Badge"/>
 <img src="https://img.shields.io/badge/Industry-Aviation-orange?style=for-the-badge&logo=airplane&logoColor=white" alt="Industry Badge"/>
 
 **🔗 Connecting Data • Insights • Decisions**
@@ -20,7 +20,7 @@
     ╭─────────────────────────────────────────────╮
     │  🧠 Synapta Neural Intelligence Active      │
     │  📊 Real-time Monitoring: 1,247 Aircraft   │
-    │  🔍 Anomaly Detection: 100% Accuracy       │
+    │  🔍 Anomaly Detection: 90+% Accuracy       │
     │  ⚡ Processing Speed: 2.3s Response        │
     ╰─────────────────────────────────────────────╯
          ↓ Neural Connections ↓
@@ -68,7 +68,7 @@ Like synapses in the brain, Synapta creates intelligent connections between:
 
 | Metric | Performance | Status |
 |--------|-------------|--------|
-| 🎯 **Anomaly Detection Accuracy** | **100%** | ✅ Production Ready |
+| 🎯 **Anomaly Detection Accuracy** | **90+%** | ✅ Production Ready |
 | 🔍 **Data Processing Success Rate** | **97.4%** | ✅ Enterprise Grade |
 | 💰 **Cost Reduction** | **$50M+ annually** | 📈 Proven ROI |
 | ⏱️ **AOG Time Reduction** | **30%** | 🚀 Industry Leading |
@@ -89,7 +89,7 @@ Like synapses in the brain, Synapta creates intelligent connections between:
 ### 🔍 **SynapSense**
 **Real-Time Anomaly Detection**
 
-![Anomaly Detection](https://img.shields.io/badge/Accuracy-100%25-brightgreen?style=flat-square)
+![Anomaly Detection](https://img.shields.io/badge/Accuracy-90+%25-brightgreen?style=flat-square)
 
 Advanced 1D CNN/Transformer architecture processing 17-channel sensor data from real flights
 
@@ -136,7 +136,7 @@ python synapta_run.py
 ║   🔗 Connecting Data • Insights • Decisions                  ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-✅ SynapSense: 100% accuracy on flight sensor data
+✅ SynapSense: 90+% accuracy on flight sensor data
 ✅ SynapVision: 92% accuracy on thermal damage detection  
 ✅ SynapPredict: 35.39 MAE on RUL prediction
 🛩️ Synapta ready for Airbus deployment!
@@ -396,7 +396,7 @@ kubectl port-forward service/synapta 8501:8501
 
 | Module | Metric | Performance | Status |
 |--------|--------|-------------|--------|
-| 🔍 **SynapSense** | Accuracy | **100%** | ✅ Production Ready |
+| 🔍 **SynapSense** | Accuracy | **90+%** | ✅ Production Ready |
 | 👁️ **SynapVision** | Accuracy | **92%** | ✅ Production Ready |
 | 🔮 **SynapPredict** | MAE | **35.39 cycles** | ✅ Production Ready |
 
@@ -464,7 +464,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
     🌅 Dawn Operations                           🌆 Evening Operations
          │                                           │
     ✈️ A350-001 ────────────────────────────────────→ ✈️ A320-102
-    📊 Sensors: ████████████ 100%                   📊 Sensors: ████████████ 100%
+    📊 Sensors: ████████████ 90+%                   📊 Sensors: ████████████ 90+%
     🔍 Status: ✅ HEALTHY                           � Status: ⚠️  MONITORING
     �️ Alt: 35,000ft              e                 🛰️ Alt: 28,000ft
     ⚡ Speed: 450 kts                               ⚡ Speed: 380 kts
@@ -478,10 +478,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
     ║  ┌─────────────┐   ┌─────────────┐   ┌─────────────┐            ║
     ║  │ Anomaly     │   │ Damage      │   │ RUL         │            ║
     ║  │ Detection   │   │ Analysis    │   │ Prediction  │            ║
-    ║  │ 100% ✅     │   │ 92% ✅      │   │ 35.39 MAE  │            ║
+    ║  │ 90+% ✅     │   │ 92% ✅      │   │ 35.39 MAE  │            ║
     ║  └─────────────┘   └─────────────┘   └─────────────┘            ║
     ║                                                                  ║
-    ║  Neural Connections: ████████████████████████████████ 100%      ║
+    ║  Neural Connections: ████████████████████████████████ 90+%      ║
     ╚══════════════════════════════════════════════════════════════════╝
          │                     │                     │
          ↓                     ↓                     ↓
@@ -495,7 +495,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
     
     📈 Live Performance Metrics:
     ├─ Aircraft Monitored: 1,247 🛩️
-    ├─ Neural Accuracy: 100% 🧠
+    ├─ Neural Accuracy: 90+% 🧠
     ├─ Processing Speed: 2.3s ⚡
     ├─ Anomalies Detected: 3 today 🔍
     ├─ Maintenance Alerts: 7 pending 🔧
@@ -521,7 +521,7 @@ Flight Path: JFK ✈️ ──────────────────�
     │  ┌─────────┐  ┌─────────┐  ┌─────────────────┐         │
     │  │ 17-Ch   │  │ Neural  │  │ Maintenance     │         │
     │  │ Sensors │→ │ Network │→ │ Recommendations │         │
-    │  │ 2.3s    │  │ 100%    │  │ Real-time       │         │
+    │  │ 2.3s    │  │ 90+%    │  │ Real-time       │         │
     │  │Response │  │Accuracy │  │ Decisions       │         │
     │  └─────────┘  └─────────┘  └─────────────────┘         │
     └─────────────────────────────────────────────────────────┘
@@ -581,7 +581,7 @@ Flight Path: JFK ✈️ ──────────────────�
     📊 REAL-TIME STATISTICS:
     ├─ Total Aircraft: 1,247 🛩️
     ├─ Active Flights: 342 ✈️
-    ├─ Neural Accuracy: 100% 🧠
+    ├─ Neural Accuracy: 90+% 🧠
     ├─ Avg Response: 2.3s ⚡
     ├─ Daily Savings: $143K 💰
     └─ Uptime: 99.97% 🚀
@@ -611,4 +611,5 @@ Flight Path: JFK ✈️ ──────────────────�
 *Experience the future of aircraft health monitoring today.* ✈️✨
 
 </div>
+
 
